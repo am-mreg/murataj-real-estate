@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" fill="none">
+  <rect width="200" height="50" rx="12" fill="#0F5132" />
+  <path d="M30 40L50 10L70 40" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="110" cy="25" r="12" fill="#F8FAFC" />
+  <text x="130" y="32" font-family="Inter, sans-serif" font-size="18" fill="#F8FAFC">Murataj</text>
+</svg>

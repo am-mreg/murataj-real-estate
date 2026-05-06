@@ -1,0 +1,17 @@
+{
+  "name": "Murataj Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "workspaceFolder": "/workspaces/murataj-real-estate",
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "extensions": [
+    "ms-python.python",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint"
+  ],
+  "postCreateCommand": "pip install -r backend/requirements.txt && cd frontend && npm install",
+  "remoteUser": "root"
+}
